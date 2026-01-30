@@ -1,0 +1,11 @@
+name: Simple Hello Action
+
+on:
+  workflow_dispatch:   # allows manual trigger
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 24f2000844@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
